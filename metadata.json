@@ -1,0 +1,6 @@
+{
+  "name": "Oralis Dental",
+  "description": "Modern preventive, restorative, and cosmetic dental clinic with online appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
